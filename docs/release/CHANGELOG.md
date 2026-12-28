@@ -5,6 +5,16 @@ Le format s'appuie sur Keep a Changelog, et le projet suit le versionnage séman
 
 ## [Non publié]
 
+## [1.1.3] - 2026-12-28
+
+### Modifié
+
+- React passe de la version 19.2 à la 19.3. Les icônes et les outils de construction et de test sont aussi mis à jour. Aucun changement de fonctionnement attendu.
+
+### Sécurité
+
+- Electron passe de la version 43 à la 45, qui corrige plusieurs failles de sécurité connues.
+
 ## [1.1.2] - 2026-08-10
 
 ### Modifié

@@ -1,4 +1,4 @@
-# Gestionnaire Ouvrage - v1.1.2
+# Gestionnaire Ouvrage - v1.1.3
 
 Client de bureau Windows pour cataloguer et consulter une collection personnelle d'ouvrages. Interface de bureau de l'API Gestionnaire Ouvrage (Cloudflare Worker + D1), en remplacement d'une application Python/PyQt6/SQLite dont la base vivait sur un dossier synchronisé.
 
@@ -23,7 +23,7 @@ Cataloguer, organiser et parcourir une collection personnelle d'ouvrages avec un
 
 | Couche         | Technologie                                                       |
 | -------------- | ----------------------------------------------------------------- |
-| Exécution      | Node.js 24+ · Electron 43                                         |
+| Exécution      | Node.js 24+ · Electron 45                                         |
 | Langage        | TypeScript strict                                                 |
 | Rendu          | React 19, composants fonctionnels et hooks uniquement             |
 | Construction   | electron-vite                                                     |
